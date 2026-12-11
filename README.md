@@ -49,7 +49,7 @@ make kernel           # (opcional) registra el kernel para VSCode
 ## Flujo de trabajo
 
 - Código en notebooks dentro de `notebooks/` siguiendo la convención de `notebooks/README.md`; las funciones compartidas van en `src/rogii/`.
-- Los outputs de los notebooks se eliminan automáticamente al commitear (nbstripout), así los diffs quedan limpios.
+- Los notebooks se commitean ejecutados, con sus outputs, para que la revisión en GitHub muestre los resultados. Antes de commitear, ejecútalos de arriba abajo (`Restart & Run All`).
 - Submissions: `make submit FILE=submissions/archivo.csv MSG="descripción"`.
 - Una rama por persona/experimento; PRs a `main`.
 
