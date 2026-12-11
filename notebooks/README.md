@@ -16,7 +16,7 @@ Los datos se descargan con `make data` (ver README del repo). Dependencias: 02 y
 
 Reglas:
 - Rutas relativas a la raíz del repo: `../data/raw/`, `../submissions/`.
-- Los outputs se limpian al commitear (`nbstripout` via pre-commit); guardar figuras importantes en `reports/figures/`.
+- Los notebooks se commitean ejecutados y con outputs (la revisión se hace en GitHub). Ejecutarlos completos antes de commitear; guardar además las figuras importantes en `reports/figures/`.
 - Un notebook por etapa, corto: carga, modelo, evaluación, exportación. Lo que se reutiliza entre notebooks vive en `src/rogii/` (`data.py`: carga, limpieza, folds y métrica; `geom.py`: modelos geométricos y sigma; `gr.py`: alineación de GR). Los notebooks lo importan con `from rogii.data import ...`; `uv sync` instala el paquete.
 - Las celdas de exploración, pruebas sobre un pozo y análisis que justifican una decisión van al notebook de exploración del autor (`NN_tema_autor.ipynb`), no al notebook de etapa. En el de etapa queda la decisión escrita en una celda de texto.
 - Nada de celdas de entorno (Colab, Drive, `git clone`, comprobaciones de rutas) dentro de los notebooks: las rutas son relativas y el setup es una sola celda al inicio.
